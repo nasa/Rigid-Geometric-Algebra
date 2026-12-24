@@ -47,4 +47,4 @@ Perwass, C., Geometric Algebra with Applications in Engineering, Springer, 2010,
 
 MacDonald, A., Geometric Algebra and Calculus, Vols. 1 & 2, CreateSpace Independent Publishing, 2021, ISBN: 978-1453854938, 978-1480132450.
 
-Lengyel, E., Projective Geometric Algebra Illuminated (forthcoming as of Dec 2023), Terathon Software, 2023, ISBN: 979-8985358247.
+Lengyel, E., Projective Geometric Algebra Illuminated, Terathon Software, 2024, ISBN: 979-8985358247.
